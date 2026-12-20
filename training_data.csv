@@ -1,0 +1,201 @@
+text,category
+"I was charged twice on my credit card for the same monthly subscription invoice.",Billing & Payments
+"My refund was approved three weeks ago but the money still has not appeared in my bank account.",Billing & Payments
+"The invoice amount is much higher than the quoted price with unexpected hidden fees.",Billing & Payments
+"My online payment failed yet the amount was deducted from my debit account immediately.",Billing & Payments
+"Auto-renewal billed my card even though I cancelled my membership last week.",Billing & Payments
+"I need a corrected GST tax invoice because the company name and billing address are wrong.",Billing & Payments
+"Promo code discount was not applied during checkout and I was overcharged by forty dollars.",Billing & Payments
+"Late payment fee was added erroneously even though I paid before the due date.",Billing & Payments
+"Direct debit pulled the wrong installment amount from my checking account this morning.",Billing & Payments
+"Cannot download my billing statements or payment receipts from the account portal.",Billing & Payments
+"The vendor billed me for an annual plan instead of the monthly plan I selected.",Billing & Payments
+"My security deposit refund has been pending for over forty-five days without update.",Billing & Payments
+"Currency conversion rate applied on my international payment was completely incorrect.",Billing & Payments
+"Transaction keeps showing pending and my card limit is blocked due to duplicate authorization.",Billing & Payments
+"Billing department sent me a past-due warning notice for an invoice I already settled.",Billing & Payments
+"I paid the full balance via bank transfer and shared the receipt but my account still shows unpaid.",Billing & Payments
+"Overdraft fees occurred because the merchant submitted my payment twice on the same day.",Billing & Payments
+"There is an unexplained service surcharge on my latest electricity utility bill.",Billing & Payments
+"Credit note issued after order cancellation was never credited back to my wallet balance.",Billing & Payments
+"Subscription downgrade took effect immediately but I was still charged the premium rate.",Billing & Payments
+"Payment gateway timed out during UPI checkout and no refund confirmation arrived.",Billing & Payments
+"Monthly statement shows recurring add-on charges that I never authorized or enabled.",Billing & Payments
+"EMI installment deduction happened twice for the same loan billing cycle.",Billing & Payments
+"My corporate billing contact updated months ago yet invoices still go to the old email.",Billing & Payments
+"Requesting urgent clarification on a penalty fee charged without prior billing notification.",Billing & Payments
+"The mobile app crashes immediately every time I try to open the dashboard screen.",Technical & IT Support
+"Our production API returns HTTP 500 internal server error on every checkout request.",Technical & IT Support
+"Website login page keeps spinning and times out after the latest software update.",Technical & IT Support
+"Cloud backup sync has been failing with error code 403 for the past three days.",Technical & IT Support
+"Desktop software freezes whenever I export a PDF report larger than ten pages.",Technical & IT Support
+"Two-factor authentication SMS codes are delayed by thirty minutes or never arrive.",Technical & IT Support
+"Database connection drops intermittently causing our internal portal to go offline.",Technical & IT Support
+"System outage is blocking our entire team from accessing customer records right now.",Technical & IT Support
+"Email notifications and webhook callbacks stopped firing after yesterday's deployment.",Technical & IT Support
+"Browser compatibility bug breaks the search filter bar completely on Safari and Firefox.",Technical & IT Support
+"Unable to upload CSV files because the importer throws an unhandled JSON parsing error.",Technical & IT Support
+"Wi-Fi connectivity keeps disconnecting in the conference room network access point.",Technical & IT Support
+"VPN client fails to establish a tunnel after upgrading my laptop operating system.",Technical & IT Support
+"Search indexing is stuck so newly created tickets do not appear in the web portal.",Technical & IT Support
+"Dashboard charts fail to load and show a blank white screen with JavaScript errors.",Technical & IT Support
+"SSL certificate expired on the client portal causing security warnings in browsers.",Technical & IT Support
+"Password reset email link returns a 404 page not found error every time I click it.",Technical & IT Support
+"Automated nightly scheduler job failed silently and corrupted our reporting snapshot.",Technical & IT Support
+"Video calling audio cuts out continuously during meetings on the desktop client.",Technical & IT Support
+"Printer driver network integration stopped working after the firmware patch.",Technical & IT Support
+"Mobile push notifications duplicate five times for a single alert message.",Technical & IT Support
+"API rate limiter is falsely blocking legitimate requests from our whitelisted IP address.",Technical & IT Support
+"Software installer fails mid-way with missing dynamic library dependency error.",Technical & IT Support
+"Single sign-on SAML integration rejects valid corporate tokens since this morning.",Technical & IT Support
+"App consumes excessive battery and slows down my phone right after the latest release.",Technical & IT Support
+"The support representative was rude and disconnected my phone call without resolving my issue.",Customer Service & Conduct
+"Nobody has responded to my five follow-up emails sent over the last ten business days.",Customer Service & Conduct
+"Store manager spoke disrespectfully to my elderly parents in front of other customers.",Customer Service & Conduct
+"I waited on hold for nearly two hours only to be transferred to the wrong department.",Customer Service & Conduct
+"Agent gave me completely misleading information about the return policy and warranty.",Customer Service & Conduct
+"Staff refused to escalate my unresolved complaint to a supervisor when I politely asked.",Customer Service & Conduct
+"Customer service promised a callback within twenty-four hours and never called back.",Customer Service & Conduct
+"Chat support kept pasting irrelevant scripted replies without reading my actual question.",Customer Service & Conduct
+"Receptionist was dismissive and refused to provide written acknowledgement of my request.",Customer Service & Conduct
+"Ticket was marked resolved automatically even though nobody contacted or helped me.",Customer Service & Conduct
+"Front desk employee used unprofessional language when I asked about the queue delay.",Customer Service & Conduct
+"Multiple agents contradicted each other giving three different answers to the same query.",Customer Service & Conduct
+"My feedback survey comments were ignored and the exact same poor service happened again.",Customer Service & Conduct
+"Branch staff refused to assist a customer who needed accessibility accommodation.",Customer Service & Conduct
+"I had to repeat my entire complaint story four times across different support transfers.",Customer Service & Conduct
+"Salesperson pressured me with aggressive tactics and hid crucial cancellation conditions.",Customer Service & Conduct
+"Helpline closes earlier than advertised leaving customers unable to reach support.",Customer Service & Conduct
+"Representative laughed off a serious concern regarding a delayed medical reimbursement.",Customer Service & Conduct
+"Poor communication from the onboarding team left my inquiry stranded for two weeks.",Customer Service & Conduct
+"Complaint desk gave no apology or ownership after keeping us waiting past our appointment.",Customer Service & Conduct
+"Employee displayed discriminatory behavior while processing our service request.",Customer Service & Conduct
+"Service agent promised a written confirmation email after our call but sent nothing.",Customer Service & Conduct
+"Escalation team closed my case without explaining the reasoning or offering next steps.",Customer Service & Conduct
+"Staff member argued loudly with a patron instead of calmly resolving the billing confusion.",Customer Service & Conduct
+"Follow-up support has been unacceptably slow despite repeated polite reminders.",Customer Service & Conduct
+"My express package is five days late and the tracking number has not updated since Monday.",Delivery & Logistics
+"Courier marked the parcel as delivered to my front door but nothing arrived anywhere.",Delivery & Logistics
+"Received a completely wrong product inside the shipping box with someone else's packing slip.",Delivery & Logistics
+"The fragile glass order arrived shattered because there was zero bubble wrap inside the carton.",Delivery & Logistics
+"Delivery driver tossed the heavy parcel over the fence in the rain leaving it soaked.",Delivery & Logistics
+"Shipment has been stuck at the regional sorting warehouse hub for over a week.",Delivery & Logistics
+"Package arrived opened and half of the ordered items were missing from the sealed box.",Delivery & Logistics
+"Warehouse dispatched my order to the wrong city despite confirming the updated address.",Delivery & Logistics
+"Return pickup courier failed to show up three consecutive times wasting my entire day.",Delivery & Logistics
+"Tracking page says attempted delivery though I was home all day and no bell rang.",Delivery & Logistics
+"Cold-chain grocery delivery arrived warm with thawed frozen food items inside.",Delivery & Logistics
+"Courier refused to deliver to our apartment floor and abandoned the boxes at the gate.",Delivery & Logistics
+"Scheduled furniture delivery window passed by six hours with zero phone notification.",Delivery & Logistics
+"International customs clearance paperwork was missing causing an indefinite shipping delay.",Delivery & Logistics
+"Part of my split shipment never arrived even though the portal lists the order complete.",Delivery & Logistics
+"Outer carton was crushed during transit and the electronics box inside was severely dented.",Delivery & Logistics
+"Same-day delivery surcharge was paid yet the package arrived four days later.",Delivery & Logistics
+"Driver dropped my confidential documents at a neighbor's house two blocks away.",Delivery & Logistics
+"Pallet freight shipment arrived short by four cartons compared to the bill of lading.",Delivery & Logistics
+"No tracking link was ever emailed after the merchant marked my item as shipped.",Delivery & Logistics
+"Express air cargo got rerouted twice and missed our critical event deadline.",Delivery & Logistics
+"Package is lost in transit and the carrier has offered no resolution after ten days.",Delivery & Logistics
+"Delivery partner demanded an extra cash tip that was not part of the prepaid order.",Delivery & Logistics
+"Wrong quantity shipped; I ordered six units and only received two in the parcel.",Delivery & Logistics
+"Parcel locker code did not work and the courier sent my package back to the sender.",Delivery & Logistics
+"The laptop battery overheats dangerously and shuts off after only twenty minutes of use.",Product Quality & Defects
+"Brand new washing machine leaks dirty water from the bottom gasket during the spin cycle.",Product Quality & Defects
+"Headphones stopped producing sound in the left earcup just two weeks after purchase.",Product Quality & Defects
+"Product arrived defective straight out of the box with a cracked LCD display panel.",Product Quality & Defects
+"Power adapter started sparking and smelling like burnt plastic while plugged in.",Product Quality & Defects
+"Wooden chair leg snapped under normal weight causing a safety hazard right away.",Product Quality & Defects
+"Stitching tore apart along the zipper seam after washing the jacket one single time.",Product Quality & Defects
+"Food container seal was broken and the product inside had expired two months ago.",Product Quality & Defects
+"Replacement brake pads emit loud grinding noises and fail to match the vehicle specification.",Product Quality & Defects
+"Missing screws and mounting bracket hardware prevented assembling the office desk.",Product Quality & Defects
+"Air conditioner compressor vibrates violently and blows warm air instead of cooling.",Product Quality & Defects
+"Blender motor burned out with smoke coming from the base on its very first use.",Product Quality & Defects
+"Fabric color faded drastically and bled dye across other clothes on gentle wash.",Product Quality & Defects
+"Software license key sold inside the sealed retail box is invalid and unusable.",Product Quality & Defects
+"Ceramic mug handle broke off cleanly while holding hot tea risking a burn injury.",Product Quality & Defects
+"Smartphone touchscreen developed dead pixels and ghost touches within one month.",Product Quality & Defects
+"Water purifier filter cartridge produces cloudy water with an unpleasant chemical taste.",Product Quality & Defects
+"Shoes arrived with visibly uneven soles and glue peeling away from the toe box.",Product Quality & Defects
+"Electric kettle automatic shutoff switch failed causing boiling water to overflow.",Product Quality & Defects
+"Treadmill belt slips dangerously while running at moderate speeds.",Product Quality & Defects
+"Printer outputs smeared vertical black streaks even after installing genuine ink cartridges.",Product Quality & Defects
+"Watch strap clasp will not stay latched causing the watch to fall off repeatedly.",Product Quality & Defects
+"Drill chuck wobbles off-center making accurate drilling completely impossible.",Product Quality & Defects
+"Thermostat sensor reads five degrees higher than actual room temperature constantly.",Product Quality & Defects
+"Battery pack swelled up after six months making the device casing bulge open.",Product Quality & Defects
+"Unauthorized login from an unknown overseas IP address accessed my account last night.",Account & Security
+"Someone changed my account email and password without sending any verification alert.",Account & Security
+"I received a suspicious phishing email claiming to be from your team asking for my PIN.",Account & Security
+"My account was locked out permanently after a system glitch and I cannot recover access.",Account & Security
+"Customer personal phone numbers appear visible to other users on the public profile page.",Account & Security
+"I suspect a data breach because I began receiving scam calls right after registering here.",Account & Security
+"Two-factor security settings were disabled unexpectedly on my administrator profile.",Account & Security
+"API secret token was exposed in a public log file and needs immediate revocation.",Account & Security
+"Unable to delete my personal data and close my account under privacy regulations.",Account & Security
+"Fraudulent orders were placed using my saved payment profile after my account was hacked.",Account & Security
+"Session timeout does not log users out on shared kiosk computers posing a security risk.",Account & Security
+"Identity verification document upload failed leaving my verified account suspended.",Account & Security
+"Unknown devices remain signed in even after I clicked sign out from all sessions.",Account & Security
+"I received someone else's private medical or financial documents inside my account inbox.",Account & Security
+"Brute force login attempts are spamming my email with dozens of one-time password codes.",Account & Security
+"Role-based permissions bug gave a junior contractor access to confidential payroll records.",Account & Security
+"My account got suspended erroneously with no security notice or appeal channel.",Account & Security
+"Encryption certificate warning appeared when entering sensitive details on your form.",Account & Security
+"Backup recovery codes generated during onboarding are rejected as invalid.",Account & Security
+"Account takeover attempt triggered password resets on my linked banking and email services.",Account & Security
+"Former employee still retains active login credentials to our company workspace.",Account & Security
+"Social security or national ID number was displayed unmasked on a printed receipt.",Account & Security
+"Malicious link inside an internal messaging thread redirected staff to a fake login page.",Account & Security
+"Biometric fingerprint authentication stopped working allowing fallback without PIN check.",Account & Security
+"Concerned about excessive location tracking permissions requested by the updated mobile app.",Account & Security
+"There is a major water pipe leak flooding the third floor hallway near the elevators.",Infrastructure & Facilities
+"Building power outage knocked out emergency lighting and air conditioning on level two.",Infrastructure & Facilities
+"Elevator number two got stuck between floors with passengers trapped inside this morning.",Infrastructure & Facilities
+"HVAC heating system failed completely during freezing winter weather in the office wing.",Infrastructure & Facilities
+"Broken staircase handrail poses an immediate fall hazard for visitors and staff.",Infrastructure & Facilities
+"Parking garage gate barrier has been jammed open since yesterday reducing building security.",Infrastructure & Facilities
+"Restroom sewage backup created an unbearable odor and sanitation hazard on the ground floor.",Infrastructure & Facilities
+"Ceiling tiles are sagging and dripping water directly over workstation desks.",Infrastructure & Facilities
+"Wheelchair ramp door opener button is broken blocking step-free entrance accessibility.",Infrastructure & Facilities
+"Fire exit corridor is partially blocked by stacked empty shipping pallets and debris.",Infrastructure & Facilities
+"Streetlight outside the main campus gate has been burnt out creating dark unsafe walkways.",Infrastructure & Facilities
+"Generator backup failed to start during the brief electrical grid fluctuation.",Infrastructure & Facilities
+"Cafeteria ventilation hood stopped pulling smoke leaving the entire dining area hazy.",Infrastructure & Facilities
+"Cracked sidewalk pavement outside the lobby caused a visitor to trip and sprain an ankle.",Infrastructure & Facilities
+"Office drinking water dispenser is out of order and leaking onto electrical floor outlets.",Infrastructure & Facilities
+"Conference room projector mount is loose and vibrating dangerously overhead.",Infrastructure & Facilities
+"Pothole at the loading dock entrance damaged the suspension of our delivery van.",Infrastructure & Facilities
+"Security access card reader at the rear entry door remains unlocked after hours.",Infrastructure & Facilities
+"Pest infestation reported in the basement storage room near archived supplies.",Infrastructure & Facilities
+"Roof drainage gutter overflowed during heavy rain soaking the lobby reception carpet.",Infrastructure & Facilities
+"Air quality feels dusty and stifling due to overdue HVAC filter replacement.",Infrastructure & Facilities
+"Emergency fire alarm panel keeps beeping with a fault indicator all afternoon.",Infrastructure & Facilities
+"Public waiting area seating has broken sharp metal edges that could injure children.",Infrastructure & Facilities
+"Water pressure in the upper floor washrooms dropped to nearly zero all day.",Infrastructure & Facilities
+"Exposed live electrical wiring spotted beside the corridor vending machine.",Infrastructure & Facilities
+"The company forged my digital signature on an unauthorized service contract agreement.","Legal, Fraud & Compliance"
+"Seller ran an online scam collecting payment for non-existent goods and vanished.","Legal, Fraud & Compliance"
+"Employer failed to follow mandatory workplace safety audit and regulatory reporting rules.","Legal, Fraud & Compliance"
+"I am filing a formal legal notice for breach of written warranty and contract terms.","Legal, Fraud & Compliance"
+"Misleading advertisement falsely promised guaranteed returns violating consumer protection laws.","Legal, Fraud & Compliance"
+"Counterfeit branded merchandise is being sold on your marketplace as authentic.","Legal, Fraud & Compliance"
+"Insider fraud suspected where invoices were diverted to a fictitious vendor account.","Legal, Fraud & Compliance"
+"Organization refuses to honor a GDPR subject access request within the statutory deadline.","Legal, Fraud & Compliance"
+"Bribery or kickback demand was reported during the municipal permit inspection process.","Legal, Fraud & Compliance"
+"Deceptive terms buried in the agreement led to unlawful debt collection harassment.","Legal, Fraud & Compliance"
+"Regulatory license for operating this facility appears expired according to public records.","Legal, Fraud & Compliance"
+"Intellectual property infringement: another vendor copied our trademarked logo and catalog.","Legal, Fraud & Compliance"
+"Illegal dumping of hazardous chemical waste observed behind the industrial warehouse.","Legal, Fraud & Compliance"
+"Mandatory financial disclosure statement omitted material liabilities from investors.","Legal, Fraud & Compliance"
+"Phony charity campaign is exploiting your payment platform to launder fraudulent donations.","Legal, Fraud & Compliance"
+"Breach of non-disclosure agreement as confidential trade secrets were shared externally.","Legal, Fraud & Compliance"
+"Harassment and retaliation followed after I filed an internal whistleblower ethics report.","Legal, Fraud & Compliance"
+"Merchant refuses to issue statutory cooling-off period refund required by consumer law.","Legal, Fraud & Compliance"
+"Unfair discriminatory lending criteria violated equal opportunity compliance standards.","Legal, Fraud & Compliance"
+"Fake positive reviews are being posted systematically to manipulate marketplace compliance.","Legal, Fraud & Compliance"
+"Credit reporting agency refuses to remove a fraudulent loan account despite police report.","Legal, Fraud & Compliance"
+"Improper disposal of unshredded customer tax documents violated data privacy compliance.","Legal, Fraud & Compliance"
+"Vendor misrepresented safety certification labels on electrical appliances sold locally.","Legal, Fraud & Compliance"
+"Arbitration clause breach occurred when legal counsel ignored our binding settlement award.","Legal, Fraud & Compliance"
+"I will escalate this regulatory non-compliance matter to the consumer protection authority.","Legal, Fraud & Compliance"
